@@ -1,154 +1,82 @@
-<!-- ===== HEADER / BANNER ===== -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B+I'm+Ahmad+Amjad+Butt;Full+Stack+Software+Engineer;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Angular+%E2%80%A2+PostgreSQL;Building+Scalable+Enterprise+Applications" alt="Typing SVG" />
-</a>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=58A6FF&style=flat" alt="profile views" />
-  <a href="https://www.linkedin.com/in/ahmad-amjad-butt/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:ahmaddotbutt.786@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Reach%20me-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Full+Stack+Software+Engineer;Java+%7C+Spring+Boot+%7C+Angular+%7C+React;Clean%2C+maintainable+%26+scalable+code" alt="Typing SVG" />
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
-
-## 🚀 About Me
-
-<img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="coding" />
-
-```java
-public class AhmadAmjadButt {
-    String role        = "Full Stack Software Engineer";
-    String experience  = "3+ years";
-    String[] focus     = {"System Design", "Microservices", "AWS"};
-    String[] askMeAbout = {"Java", "Spring Boot", "Angular",
-                           "PostgreSQL", "REST APIs", "Docker"};
-    String motto       = "Clean, maintainable & scalable code";
-}
-```
-
-- 💼 Full Stack Engineer with **3+ years** of professional experience
-- 🌱 Currently sharpening **System Design, Microservices & AWS**
-- 👯 Open to collaborating on **Open Source Java & Angular** projects
-- ⚡ Passionate about **clean, maintainable and scalable** architecture
-
-<br clear="right"/>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
-
-## 💻 Tech Stack
-
-#### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=java,js,ts,c,cs" />
+  <a href="https://linkedin.com/in/ahmad-amjad-butt"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ahmaddotbutt.786@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=AhmadButt08&style=flat-square&color=2F81F7" alt="Profile views" />
 </p>
 
-#### Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=angular,react,html,css,tailwind,redux" />
-</p>
+</div>
 
-#### Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,nodejs" />
-</p>
+---
 
-#### Database
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
-</p>
+### About
 
-#### DevOps & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,gitlab,aws" />
-</p>
+Full Stack Software Engineer with 3+ years of professional experience, based in Islamabad, Pakistan.
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
+I work across Java/Spring Boot on the backend and TypeScript on the frontend, mostly on multitenant enterprise platforms. Day to day that means REST API design, event-driven services with Kafka, PostgreSQL tuning, and the Docker/GitLab CI pipelines that ship it all. I currently lead a small engineering team, so code review and release planning sit with me too.
 
-## 🏆 Professional Experience
+Currently going deeper on **distributed system design**, **React/Next.js**, and **AWS**.
 
-> ### 🟢 Full Stack Engineer — Netkom  `Jan 2024 – Present`
-> Enterprise Angular apps • Scalable Spring Boot REST APIs • PostgreSQL optimization • GitLab CI/CD • Docker containerization • AWS deployment
+---
 
-> ### 🔵 Front-End Engineer — Ralve  `Feb 2023 – Dec 2023`
-> React.js applications • Responsive Tailwind UI • Web scraping solutions • International remote delivery
+### Tech Stack
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
+**Languages** &nbsp;Java · TypeScript · JavaScript · SQL
 
-## 📂 Featured Projects
+**Backend** &nbsp;Spring Boot · REST APIs · Microservices · Apache Kafka · Node.js
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💎 Gemstone E-Commerce <img src="https://img.shields.io/badge/Ongoing-F59E0B?style=flat" /></h3>
-      <p>Online gemstone marketplace with catalog, cart, checkout & payment handling.</p>
-      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white" />
-      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white" />
-      <img src="https://img.shields.io/badge/E--Commerce-2EA043?style=flat" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 WhatsApp Chat Bot Platform</h3>
-      <p>QR-based WhatsApp automation bot with broadcast messaging & external API callbacks.</p>
-      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white" />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/whatsapp--web.js-25D366?style=flat&logo=whatsapp&logoColor=white" />
-      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📚 Educational Management System</h3>
-      <p>Full-stack platform for institutional management.</p>
-      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white" />
-      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white" />
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏢 Enterprise Resource Planning (ERP)</h3>
-      <p>HR, Recruitment, Vehicle Tracking & Internal Operations.</p>
-      <img src="https://img.shields.io/badge/Full_Stack-58A6FF?style=flat" />
-      <img src="https://img.shields.io/badge/Modular-8957E5?style=flat" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💰 Ledger Match</h3>
-      <p>Financial management with income, receivables & payables tracking.</p>
-      <img src="https://img.shields.io/badge/FinTech-2EA043?style=flat" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎓 Online Admission Portal</h3>
-      <p>Application tracking, document upload & admin dashboard.</p>
-      <img src="https://img.shields.io/badge/Web_App-58A6FF?style=flat" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌍 UKIM</h3>
-      <p>Enterprise web application.</p>
-      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white" />
-      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏨 Hotel Reservation System</h3>
-      <p>Booking management with REST APIs & Angular frontend.</p>
-      <img src="https://img.shields.io/badge/REST_API-FF6C37?style=flat" />
-      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white" />
-    </td>
-  </tr>
-</table>
+**Frontend** &nbsp;Angular · React · RxJS · Tailwind CSS · HTML/CSS
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
+**Data** &nbsp;PostgreSQL · MySQL · MongoDB
 
-## 🎯 Fun Fact
+**Infrastructure** &nbsp;Docker · GitLab CI/CD · Git · AWS · Linux
 
-> 💡 *I enjoy solving complex backend problems, optimizing databases, and building scalable enterprise applications.*
+**Other** &nbsp;LLM API integration (OpenAI, Groq) · Prompt engineering · Agile/Scrum
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
-</p>
+---
 
-<p align="center"><i>⭐️ From <a href="https://github.com/YOUR_USERNAME">Ahmad Amjad Butt</a></i></p>
+### Experience
+
+**Full Stack Engineer / Team Lead — Netkom** &nbsp;·&nbsp; Jan 2024 – Present
+
+Multitenant Spring Boot and Angular platforms serving multiple institutions. Built a centralised LLM gateway with JSON prompt validation and auto-repair, async per-record processing for long-running jobs, a content-reuse service that cut token spend, and a two-tier credit/quota system. Kafka integrations on a shared event schema, PostgreSQL optimisation, Docker and GitLab CI/CD deployments on AWS. Lead a small team — Scrum, code reviews, release planning.
+
+**Front-End Engineer — Ralve** &nbsp;·&nbsp; Feb 2023 – Dec 2023 &nbsp;·&nbsp; Remote
+
+React.js and JavaScript applications with Tailwind CSS, plus web scraping work. Delivered several remote client projects on schedule.
+
+---
+
+### Selected Work
+
+These were built at Netkom and for clients, so the source is private. Happy to walk through the architecture and trade-offs in any of them.
+
+| Project | What it does | Stack |
+|---|---|---|
+| **Education Management System** | School management — enrolment, installment-based fees, payment gateway, AI-assisted exams and grading | Angular · Spring Boot · PostgreSQL |
+| **Ledger Match** | Financial management and reconciliation with role-based access control | Angular · Spring Boot · PostgreSQL |
+| **ERP Platform** | HR administration, recruitment, fleet and vehicle tracking, employee records, internal comms | Angular · Spring Boot · PostgreSQL |
+| **WhatsApp Chatbot Platform** | QR-based automation with broadcast messaging and API callbacks | Spring Boot · Node.js · Angular |
+| **Online Admission Portal** | Application tracking, document upload, admin dashboard | Angular · Spring Boot |
+| **Hotel Reservation System** | Booking management with REST APIs | Angular · Spring Boot |
+| **Gemstone E-Commerce** | Marketplace with catalog, cart, checkout and payments | Angular · Spring Boot |
+
+---
+
+### GitHub
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=AhmadButt08&show_icons=true&hide_border=true&theme=github_dark&hide_title=true" alt="GitHub stats" height="150" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmadButt08&layout=compact&hide_border=true&theme=github_dark" alt="Top languages" height="150" />
+
+</div>
+
+---
+
+<div align="center">
+<sub>Open to collaborating on Java, Spring Boot and Angular projects.</sub>
+</div>
