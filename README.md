@@ -5,7 +5,6 @@
 <p>
   <a href="https://linkedin.com/in/ahmad-amjad-butt"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:ahmaddotbutt.786@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=AhmadButt08&style=flat-square&color=2F81F7" alt="Profile views" />
 </p>
 
 </div>
@@ -63,17 +62,6 @@ These were built at Netkom and for clients, so the source is private. Happy to w
 | **Online Admission Portal** | Application tracking, document upload, admin dashboard | Angular · Spring Boot |
 | **Hotel Reservation System** | Booking management with REST APIs | Angular · Spring Boot |
 | **Gemstone E-Commerce** | Marketplace with catalog, cart, checkout and payments | Angular · Spring Boot |
-
----
-
-### GitHub
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=AhmadButt08&show_icons=true&hide_border=true&theme=github_dark&hide_title=true" alt="GitHub stats" height="150" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmadButt08&layout=compact&hide_border=true&theme=github_dark" alt="Top languages" height="150" />
-
-</div>
 
 ---
 
